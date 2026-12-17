@@ -150,6 +150,8 @@ LLC's do not necessarily require a new form of corporation in their state to all
 
 Many other links about b-corps: http://driehaus.depaul.edu/about/centers-and-institutes/institute-for-business-and-professional-ethics/Pages/Benefit%20Corporation%20Portal%20Subcategories/Benefit-Corporations-Gateway-Entrepreneurs.aspx
 
+For how benefit corporations and other mission-driven legal forms protect, or fail to protect, the purpose they were chosen for, see [Holding a Mission: Money, Numbers, Procedure and Pressure](https://github.com/ParticipatoryOrgs/Mission-Driven-Legal-Forms/blob/main/holding-a-mission.md) (2026), the first article in the [Mission-Driven Legal Forms](https://github.com/ParticipatoryOrgs/Mission-Driven-Legal-Forms) repository.
+
 ### Dynamic Equity
 
 There are emerging a number of systems that allow equity to be more "equitable" without necessarily being exactly equal.
